@@ -1,0 +1,34 @@
+{
+  "name": "trainingpeaks-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that proxies between an LLM and TrainingPeaks for training data analysis, using the same internal API the TrainingPeaks web app uses.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "trainingpeaks-mcp": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js serve",
+    "login": "node dist/cli.js login",
+    "logout": "node dist/cli.js logout",
+    "status": "node dist/cli.js status",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "playwright": "^1.61.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
